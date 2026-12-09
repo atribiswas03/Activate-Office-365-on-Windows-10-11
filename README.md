@@ -25,6 +25,5 @@ irm https://get.activated.win | iex
 
 ----------------------------------------
 
-Made with Love ❤️
 
 
